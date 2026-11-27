@@ -8,16 +8,8 @@ entry_file = "necto.spec"
 
 [[config]]
 project_name = "Nexto"
-bot_configs = ["nexto/bot.toml"]
+bot_configs = ["nexto/bot.toml", "nexto/toxic.bot.toml"]
 
 [config.builder_config]
 builder_type = "pyinstaller"
 entry_file = "nexto.spec"
-
-[[config]]
-project_name = "NextoToxic"
-bot_configs = ["nexto/toxic.bot.toml"]
-
-[config.builder_config]
-builder_type = "pyinstaller"
-entry_file = "nexto_toxic.spec"

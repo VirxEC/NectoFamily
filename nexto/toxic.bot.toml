@@ -2,8 +2,12 @@
 [settings]
 name = "Nexto (Toxic!)"
 loadout_file = "loadout.toml"
-run_command = "uv run toxic.py"
+run_command = "uv run bot.py"
+run_command_linux = "uv run bot.py"
 agent_id = "rlgym/nexto-toxic"
+
+[settings.environment]
+NEXTO_VARIANT = "toxic"
 
 [details]
 description = "Nexto, but angry"

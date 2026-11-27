@@ -21,8 +21,10 @@ Install the normal bot requirements via `pip install -r requirements.txt`.
 1. `pip install pyinstaller`
 1. `pyinstaller --onefile necto/bot.py --paths=necto --add-data=necto/necto-model.pt:. --exclude-module=torch --hidden-import=timeit --hidden-import=pickletools --hidden-import=uuid --hidden-import=unittest.mock  --hidden-import=ctypes.wintypes --name necto`
 1. `pyinstaller --onefile nexto/bot.py --paths=nexto --add-data=nexto/nexto-model.pt:. --exclude-module=torch --hidden-import=timeit --hidden-import=pickletools --hidden-import=uuid --hidden-import=unittest.mock  --hidden-import=ctypes.wintypes --name nexto`
-1. `pyinstaller --onefile nexto/toxic.py --paths=nexto --add-data=nexto/nexto-model.pt:. --exclude-module=torch --hidden-import=timeit --hidden-import=pickletools --hidden-import=uuid --hidden-import=unittest.mock  --hidden-import=ctypes.wintypes --name nexto_toxic`
 
-This will generate `necto.spec`, `nexto.spec` and `nexto_toxic.spec` as well as runnable binaries in `dist/`.
+These commands generate `necto.spec`, `nexto.spec`, and runnable binaries in `dist/`.
+Run `bob build bob.toml` with [Bob](https://github.com/RLBot/bob/releases/latest) to build the botpack projects.
 
-These `.spec` files are pointed to in `bob.toml`. [Bob](https://github.com/RLBot/bob/releases/latest) can now be used to build these bots, via `./bob build bob.toml`
+Nexto and Toxic Nexto share one executable per platform.
+Their bot configs keep separate GUI entries and set `NEXTO_VARIANT` to `standard` or `toxic`.
+Use a GUI version that supports `[settings.environment]` to launch the variants.

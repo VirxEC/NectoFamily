@@ -7,6 +7,7 @@ except ImportError:
     import torch
 
 import math
+import os
 import random
 
 import numpy as np
@@ -474,4 +475,13 @@ class Nexto(Bot):
 
 
 if __name__ == "__main__":
-    Nexto().run(wants_match_communications=False, wants_ball_predictions=False)
+    variant = os.getenv("NEXTO_VARIANT", "standard")
+    if variant not in ("standard", "toxic"):
+        raise SystemExit(
+            f"Invalid NEXTO_VARIANT: {variant!r}. Use 'standard' or 'toxic'."
+        )
+
+    is_toxic = variant == "toxic"
+    Nexto(is_toxic=is_toxic).run(
+        wants_match_communications=is_toxic, wants_ball_predictions=False
+    )

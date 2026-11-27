@@ -3,7 +3,11 @@
 name = "Nexto"
 loadout_file = "loadout.toml"
 run_command = "uv run bot.py"
+run_command_linux = "uv run bot.py"
 agent_id = "rlgym/nexto"
+
+[settings.environment]
+NEXTO_VARIANT = "standard"
 
 [details]
 description = "Nexto is version 2 of Necto, the official RLGym community bot, trained using PPO with workers run by people all around the world."
