@@ -26,6 +26,16 @@ trails_id = 3220
 # Goal Explosion Selection
 goal_explosion_id = 4118
 
+[blue_loadout.paint]
+car_paint_id = 12
+decal_paint_id = 12
+wheels_paint_id = 12
+boost_paint_id = 12
+antenna_paint_id = 0
+hat_paint_id = 0
+trails_paint_id = 12
+goal_explosion_paint_id = 12
+
 [orange_loadout]
 team_color_id = 69
 custom_color_id = 0
@@ -40,16 +50,6 @@ custom_finish_id = 1681
 engine_audio_id = 5635
 trails_id = 3220
 goal_explosion_id = 4118
-
-[blue_loadout.paint]
-car_paint_id = 12
-decal_paint_id = 12
-wheels_paint_id = 12
-boost_paint_id = 12
-antenna_paint_id = 0
-hat_paint_id = 0
-trails_paint_id = 12
-goal_explosion_paint_id = 12
 
 [orange_loadout.paint]
 car_paint_id = 12

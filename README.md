@@ -1,8 +1,16 @@
 # RLBot v5 Necto family
 
-This project is a fork of the RLBot v4 versions of the Necto family.
+This project ports Necto, Nexto, and Toxic Nexto from RLBot v4 to RLBot v5.
 
-It's aim is to port the bot to RLBot v5 for use in the v5 botpack.
+## License
+
+The original bots are from [Necto](https://github.com/Rolv-Arild/Necto) by Rolv, Soren, and the Necto contributors.
+The upstream code, model files, and logos use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+See [LICENSE](LICENSE) for the license text and warranty disclaimer.
+
+This port changes the bot code and configuration for RLBot v5 and adds build files for the v5 botpack.
+The model files and logos are unchanged.
+Share the upstream material and the adapted bots only for noncommercial purposes under the terms of the license.
 
 ## Prerequisites
 
@@ -17,4 +25,4 @@ Install the normal bot requirements via `pip install -r requirements.txt`.
 
 This will generate `necto.spec`, `nexto.spec` and `nexto_toxic.spec` as well as runnable binaries in `dist/`.
 
-These `.spec` files are pointed to in `bob.toml`. [Bob](https://github.com/swz-git/bob/releases/latest) can now be used to build these bots, via `./bob build bob.toml`
+These `.spec` files are pointed to in `bob.toml`. [Bob](https://github.com/RLBot/bob/releases/latest) can now be used to build these bots, via `./bob build bob.toml`
